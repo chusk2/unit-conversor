@@ -18,7 +18,7 @@ for key in ['selected_magnitude', 'input_string', 'output_string']:
     if key not in state:
         state[key] = ''
 
-magnitudes = list(state.unit_conversions.keys())
+magnitudes = sorted(state.unit_conversions.keys())
 
 
 def reset_output_metric():
